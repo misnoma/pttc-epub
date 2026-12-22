@@ -3,13 +3,35 @@
   <id>urn:uuid:pttc-epub-opds-catalog</id>
   <title>Passport to the Cosmos: A New You Tomorrow</title>
   <subtitle>Development builds and compiled EPUB releases</subtitle>
-  <updated>2026-12-22T15:55:33Z</updated>
+  <updated>2026-12-22T15:55:55Z</updated>
   <author>
     <name>James Walker Reid &amp; Julian Jahanpour</name>
     <uri>https://newyoumusical.com</uri>
   </author>
   <link rel="self" href="https://misnoma.github.io/pttc-epub/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition" />
   <link rel="start" href="https://misnoma.github.io/pttc-epub/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition" />
+  <entry>
+    <title>Passport to the Cosmos: A New You Tomorrow (Nora Ephron Rom-Com Edition) (variant-33_ephron_samemeaning)</title>
+    <id>urn:github:release:misnoma:pttc-epub:variant-33_ephron_samemeaning</id>
+    <updated>2026-12-22T15:55:55Z</updated>
+    <published>2026-12-22T15:55:55Z</published>
+    <author>
+      <name>James Walker Reid &amp; Julian Jahanpour</name>
+    </author>
+    <summary>Compiled draft build variant-33_ephron_samemeaning containing 7 chapter(s).</summary>
+    <content type="text">Compiled EPUB build containing 7 chapter(s):
+
+- chapter_01.md
+- chapter_02.md
+- chapter_03.md
+- chapter_04.md
+- chapter_05.md
+- chapter_06.md
+- chapter_07.md</content>
+    <link rel="http://opds-spec.org/acquisition" href="https://github.com/misnoma/pttc-epub/releases/download/variant-33_ephron_samemeaning/novel_33_ephron_samemeaning.epub" type="application/epub+zip" title="Download EPUB" />
+    <link rel="http://opds-spec.org/image" href="https://misnoma.github.io/pttc-epub/covers/cover_33_ephron_samemeaning.jpg" type="image/jpeg" />
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://misnoma.github.io/pttc-epub/covers/thumb_33_ephron_samemeaning.jpg" type="image/jpeg" />
+  </entry>
   <entry>
     <title>Passport to the Cosmos: A New You Tomorrow (Vernor Vinge Sci-Fi Edition) (variant-32_vinge_samemeaning)</title>
     <id>urn:github:release:misnoma:pttc-epub:variant-32_vinge_samemeaning</id>
